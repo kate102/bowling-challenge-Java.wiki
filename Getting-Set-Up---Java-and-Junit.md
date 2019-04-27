@@ -5,12 +5,12 @@ https://github.com/junit-team/junit/wiki/Download-and-Install
 
 cd
 mkdir java
- cp ~/Downloads/junit-4.10.jar ~/java/
- cp ~/Downloads/hamcrest-core-1.3.jar ~/java
+- cp ~/Downloads/junit-4.10.jar ~/java/
+- cp ~/Downloads/hamcrest-core-1.3.jar ~/java
 
 export JUNIT_HOME="$HOME/java"
 export PATH="$PATH:$JUNIT_HOME"
-export CLASSPATH="$CLASSPATH:$JUNIT_HOME/junit4.10.jar:$JUNIT_HOME/hamcrest-core-1.3.jar"
+export CLASSPATH="$CLASSPATH:$JUNIT_HOME/junit4.10.jar:$JUNIT_HOME/hamcrest-core-1.3.jar:."
 
 C:\JUNIT_WORKSPACE>javac TestJunit.java TestRunner.java
 Now run the Test Runner to see the result as follows −
